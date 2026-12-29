@@ -52,6 +52,7 @@
     .nav-actions { display: flex; align-items: center; gap: 8px; }
     .nav-link { border: 0; background: transparent; padding: 10px 12px; color: #66685f; font-weight: 700; }
     .nav-link:hover { color: var(--ink); }
+    .account-email { max-width: 180px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: var(--muted); font-size: 12px; font-weight: 800; }
     .btn {
       min-height: 42px; border: 1px solid var(--ink); border-radius: 100px;
       padding: 10px 17px; background: var(--panel); color: var(--ink); font-weight: 800;
@@ -118,6 +119,48 @@
       position: absolute; right: 18px; bottom: 16px; z-index: 3;
       color: white; font: 800 10px ui-monospace, monospace; letter-spacing: .12em;
     }
+
+    .public-content { padding: 42px 0 0; }
+    .public-section-heading { display: flex; align-items: end; justify-content: space-between; gap: 20px; margin-bottom: 16px; }
+    .public-section-heading h2 { margin: 0; font-size: clamp(26px, 4vw, 36px); letter-spacing: -.05em; }
+    .public-section-heading p { max-width: 390px; margin: 0; color: var(--muted); font-size: 13px; line-height: 1.5; }
+    .sample-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 14px; }
+    .sample-card {
+      min-width: 0; border: 1px solid var(--line); border-radius: 14px; padding: 10px;
+      background: var(--panel); text-align: left; color: var(--ink); transition: transform .16s ease, box-shadow .16s ease;
+    }
+    .sample-card:hover { transform: translateY(-3px); box-shadow: var(--shadow); }
+    .sample-art { min-height: 175px; display: grid; place-items: center; position: relative; overflow: hidden; border-radius: 9px; }
+    .sample-art::after { content: ""; position: absolute; width: 140px; height: 140px; border: 1px solid currentColor; border-radius: 50%; opacity: .25; }
+    .sample-art strong { position: relative; z-index: 1; font-size: clamp(42px, 7vw, 76px); line-height: 1; letter-spacing: -.11em; }
+    .sample-art small { position: absolute; z-index: 2; left: 12px; bottom: 10px; font: 800 9px ui-monospace, monospace; letter-spacing: .12em; }
+    .sample-nova { background: #d7f44e; color: #191b13; }
+    .sample-nova strong { font-style: italic; transform: skew(-9deg); }
+    .sample-mono { background: #20231d; color: #f4f1e8; }
+    .sample-mono strong { border: 4px solid currentColor; border-radius: 50%; padding: 12px 17px 18px 10px; font-family: Georgia,serif; font-style: italic; }
+    .sample-field { background: #ff6b35; color: #fff7e8; }
+    .sample-field strong { font-family: "Courier New",monospace; text-transform: uppercase; }
+    .sample-meta { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 12px 3px 3px; }
+    .sample-meta strong { font-size: 13px; }
+    .sample-meta span { color: var(--muted); font-size: 11px; }
+    .walkthrough {
+      display: grid; grid-template-columns: minmax(0, 1fr) minmax(260px, .75fr); gap: 28px;
+      align-items: center; padding: 22px; border: 1px solid var(--line); border-radius: 18px;
+      background: var(--ink); color: var(--panel);
+    }
+    .walk-player { min-height: 240px; position: relative; overflow: hidden; border-radius: 12px; background: #292b24; display: grid; place-items: center; }
+    .walk-player::before { content: ""; position: absolute; inset: 0; opacity: .18; background-image: linear-gradient(#d4f64a 1px,transparent 1px),linear-gradient(90deg,#d4f64a 1px,transparent 1px); background-size: 24px 24px; }
+    .walk-window { position: relative; z-index: 1; width: min(80%, 390px); aspect-ratio: 1.55; border: 1px solid #ffffff50; border-radius: 9px; background: #fffdf7; color: var(--ink); padding: 11px; box-shadow: 0 12px 30px #0005; }
+    .walk-topline { display: flex; gap: 4px; padding-bottom: 8px; border-bottom: 1px solid var(--line); }
+    .walk-topline i { width: 5px; height: 5px; border-radius: 50%; background: var(--orange); }
+    .walk-visual { height: calc(100% - 14px); display: grid; place-items: center; font-size: clamp(32px, 6vw, 58px); font-weight: 950; letter-spacing: -.1em; transition: .25s ease; }
+    .walk-play { position: absolute; z-index: 2; right: 14px; bottom: 14px; width: 46px; height: 46px; border-radius: 50%; border: 0; background: var(--lime); color: var(--ink); font-size: 17px; font-weight: 900; }
+    .walk-copy .kicker { color: var(--lime); }
+    .walk-copy h2 { margin: 14px 0 10px; font-size: clamp(25px, 4vw, 37px); letter-spacing: -.05em; }
+    .walk-copy p { margin: 0; color: #c3c4bb; font-size: 14px; line-height: 1.6; }
+    .walk-step { margin-top: 20px; color: var(--lime); font-size: 11px; font-weight: 900; letter-spacing: .1em; text-transform: uppercase; }
+    .walk-caption { margin-top: 6px; min-height: 22px; font-size: 13px; }
+    .walk-note { display: block; margin-top: 14px; color: #a5a79d; font-size: 10px; line-height: 1.5; }
 
     .studio-section { padding: 26px 0 54px; }
     .studio-heading { display: flex; align-items: end; justify-content: space-between; margin-bottom: 14px; }
@@ -195,6 +238,26 @@
     .feature-number { font-size: 11px; font-weight: 900; color: var(--orange); }
     .feature strong { display: block; font-size: 13px; margin-bottom: 3px; }
     .feature p { margin: 0; color: var(--muted); font-size: 12px; line-height: 1.5; }
+    .studio-gate {
+      min-height: 300px; display: grid; place-items: center; padding: 24px;
+      border: 1px solid var(--line); border-radius: 18px; background: var(--panel); text-align: center;
+    }
+    .studio-gate-inner { max-width: 430px; }
+    .gate-mark { width: 52px; height: 52px; margin: 0 auto 15px; border-radius: 50%; background: var(--lime); display: grid; place-items: center; font-size: 22px; }
+    .studio-gate h3 { margin: 0 0 8px; font-size: 24px; letter-spacing: -.04em; }
+    .studio-gate p { margin: 0 auto 18px; color: var(--muted); font-size: 13px; line-height: 1.55; }
+    .demo-warning { max-width: 660px; margin: 16px auto 0; padding: 11px 14px; border: 1px solid #e8c879; border-radius: 9px; background: #fff8df; color: #645021; font-size: 11px; line-height: 1.5; }
+    dialog { width: min(440px, calc(100% - 28px)); border: 1px solid var(--line); border-radius: 16px; padding: 24px; color: var(--ink); background: var(--panel); box-shadow: 0 24px 80px #0004; }
+    dialog::backdrop { background: #10110eaa; backdrop-filter: blur(3px); }
+    .dialog-top { display: flex; justify-content: space-between; align-items: start; gap: 12px; }
+    .dialog-top h2 { margin: 0; font-size: 23px; letter-spacing: -.04em; }
+    .dialog-close { width: 34px; height: 34px; border: 1px solid var(--line); border-radius: 50%; background: white; font-size: 18px; }
+    .dialog-copy { margin: 8px 0 18px; color: var(--muted); font-size: 13px; line-height: 1.5; }
+    .login-label { display: block; margin-bottom: 7px; font-size: 11px; font-weight: 900; letter-spacing: .08em; text-transform: uppercase; }
+    .login-input { width: 100%; height: 46px; padding: 0 12px; border: 1px solid var(--line); border-radius: 8px; background: white; }
+    .login-error { min-height: 18px; margin: 7px 0 0; color: #aa3224; font-size: 12px; }
+    .login-submit { width: 100%; margin-top: 8px; }
+    .login-demo-note { margin: 14px 0 0; padding-top: 12px; border-top: 1px solid var(--line); color: var(--muted); font-size: 10px; line-height: 1.5; }
 
     footer {
       min-height: 70px; display: flex; align-items: center; justify-content: space-between;
@@ -217,6 +280,8 @@
       .hero h1 { font-size: clamp(54px, 13vw, 82px); }
       .studio { grid-template-columns: 240px minmax(0,1fr); }
       .feature-strip { margin: 0 -20px; padding-left: 20px; padding-right: 20px; }
+      .sample-art { min-height: 140px; }
+      .walkthrough { grid-template-columns: 1fr; gap: 18px; }
     }
     @media (max-width: 700px) {
       .shell { padding: 0 14px; }
@@ -228,6 +293,18 @@
       .hero-copy { padding: 34px 0 30px; }
       .hero h1 { font-size: clamp(48px, 17vw, 68px); }
       .hero-copy p { font-size: 15px; }
+      .account-email { display: none; }
+      .public-content { padding-top: 28px; }
+      .public-section-heading { align-items: start; flex-direction: column; gap: 7px; }
+      .sample-grid { grid-template-columns: 1fr; }
+      .sample-card { display: grid; grid-template-columns: 115px 1fr; align-items: center; gap: 10px; }
+      .sample-art { min-height: 105px; }
+      .sample-art strong { font-size: 38px; }
+      .sample-art small { font-size: 7px; left: 7px; bottom: 6px; }
+      .sample-meta { padding: 0; display: block; }
+      .sample-meta span { display: block; margin-top: 4px; }
+      .walkthrough { padding: 14px; }
+      .walk-player { min-height: 190px; }
       .studio-heading { align-items: center; }
       .studio-heading p { display: none; }
       .studio { grid-template-columns: 1fr; }
@@ -254,6 +331,9 @@
       </a>
       <div class="nav-actions">
         <a class="nav-link" href="#studio">Studio</a>
+        <span class="account-email" id="accountEmail" hidden></span>
+        <button class="btn" id="signInButton">Sign in with Gmail</button>
+        <button class="btn" id="signOutButton" hidden>Sign out</button>
         <button class="btn btn-primary" id="topExport">Export <span aria-hidden="true">↗</span></button>
       </div>
     </nav>
@@ -265,7 +345,7 @@
         <div class="kicker"><span class="kicker-dot"></span> Independent brand studio</div>
         <h1>Make it<br><span>yours.</span></h1>
         <p>Create an original mark, style your lettering, and preview it on apparel in real time.</p>
-        <button class="btn btn-dark" id="startButton">Open the studio <span aria-hidden="true">↓</span></button>
+        <button class="btn btn-dark" id="startButton">Try the studio <span aria-hidden="true">↓</span></button>
       </div>
       <div class="hero-art" aria-label="Bold LAP monogram">
         <strong>LAP</strong>
@@ -273,7 +353,59 @@
       </div>
     </section>
 
+    <section class="public-content" aria-label="Explore the studio">
+      <div class="public-section-heading">
+        <h2>Start with a little inspiration.</h2>
+        <p>Explore a few original sample marks, then customize one in the studio.</p>
+      </div>
+      <div class="sample-grid" aria-label="Sample logo styles">
+        <button class="sample-card" data-sample-name="NOVA" data-sample-color="#171813" data-sample-bg="#d7f44e">
+          <span class="sample-art sample-nova"><strong>NOVA</strong><small>FORM / 01</small></span>
+          <span class="sample-meta"><strong>Nova Athletics</strong><span>Bold · Sport</span></span>
+        </button>
+        <button class="sample-card" data-sample-name="M" data-sample-color="#f4f1e8" data-sample-bg="#20231d">
+          <span class="sample-art sample-mono"><strong>M</strong><small>FORM / 02</small></span>
+          <span class="sample-meta"><strong>Mono Supply</strong><span>Editorial · Classic</span></span>
+        </button>
+        <button class="sample-card" data-sample-name="FIELD" data-sample-color="#fff7e8" data-sample-bg="#ff6b35">
+          <span class="sample-art sample-field"><strong>FIELD</strong><small>FORM / 03</small></span>
+          <span class="sample-meta"><strong>Field Notes</strong><span>Utility · Modern</span></span>
+        </button>
+      </div>
+    </section>
+
+    <section class="public-content" aria-labelledby="walkTitle">
+      <div class="walkthrough">
+        <div class="walk-player" aria-label="Animated studio walkthrough">
+          <div class="walk-window">
+            <div class="walk-topline"><i></i><i></i><i></i></div>
+            <div class="walk-visual" id="walkVisual">YOUR MARK</div>
+          </div>
+          <button class="walk-play" id="walkPlay" aria-label="Play studio walkthrough" aria-pressed="false">▶</button>
+        </div>
+        <div class="walk-copy">
+          <div class="kicker"><span class="kicker-dot"></span> A quick tour</div>
+          <h2 id="walkTitle">From blank canvas to brand.</h2>
+          <p>See how the studio works before you jump in.</p>
+          <div class="walk-step" id="walkStep">Step 1 / 3</div>
+          <div class="walk-caption" id="walkCaption">Choose your lettering and start shaping a mark.</div>
+          <small class="walk-note">Animated product walkthrough — no external video or tracking.</small>
+        </div>
+      </div>
+    </section>
+
     <section class="studio-section" id="studio">
+      <div class="studio-gate" id="studioGate">
+        <div class="studio-gate-inner">
+          <div class="gate-mark" aria-hidden="true">✦</div>
+          <h3>Your studio is waiting.</h3>
+          <p>Sign in with a Gmail address to open the logo and apparel editor. Sample styles and the walkthrough stay open to everyone.</p>
+          <button class="btn btn-dark" id="gateSignIn">Continue with Gmail</button>
+          <div class="demo-warning"><strong>Demo only:</strong> this page checks the email format in your browser. It does not contact Google, verify an account, or securely protect studio content.</div>
+        </div>
+      </div>
+
+      <div id="studioWorkspace" hidden>
       <div class="studio-heading">
         <div>
           <h2>Design studio</h2>
@@ -281,7 +413,6 @@
         </div>
         <button class="btn" id="saveTop">Save project</button>
       </div>
-
       <div class="studio">
         <aside class="sidebar">
           <div class="mode-tabs" role="group" aria-label="Design mode">
@@ -353,6 +484,7 @@
         <div class="feature"><span class="feature-number">02</span><div><strong>Preview apparel</strong><p>See your artwork on tees and hoodies.</p></div></div>
         <div class="feature"><span class="feature-number">03</span><div><strong>Export instantly</strong><p>Download a clean 600 × 600 PNG.</p></div></div>
       </div>
+      </div>
     </section>
   </main>
 
@@ -361,12 +493,92 @@
     <span>CREATE WITHOUT LIMITS</span>
   </footer>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <dialog id="loginDialog" aria-labelledby="loginTitle">
+    <div class="dialog-top">
+      <h2 id="loginTitle">Continue with Gmail</h2>
+      <button class="dialog-close" id="closeLogin" aria-label="Close sign-in dialog">×</button>
+    </div>
+    <p class="dialog-copy">Enter a Gmail address to preview the signed-in studio experience.</p>
+    <form id="loginForm">
+      <label class="login-label" for="loginEmail">Gmail address</label>
+      <input class="login-input" id="loginEmail" type="email" placeholder="you@gmail.com" autocomplete="email" required>
+      <p class="login-error" id="loginError" role="alert"></p>
+      <button class="btn btn-primary login-submit" type="submit">Continue in demo</button>
+    </form>
+    <p class="login-demo-note">Demo sign-in only. This does not authenticate with Google, verify ownership, or create a secure account. Don't enter a password.</p>
+  </dialog>
 
   <script>
     let mode = 'logo', art = null, px = 300, py = 300, dragging = false, history = [];
+    let signedInEmail = '', pendingSample = null, walkTimer = null, walkIndex = 0;
     const c = document.getElementById('canvas');
     const x = c.getContext('2d');
     const $ = id => document.getElementById(id);
+    const walkthrough = [
+      { visual: 'YOUR MARK', background: '#d7f44e', color: '#171813', caption: 'Choose your lettering and start shaping a mark.' },
+      { visual: 'TEE', background: '#ff6b35', color: '#fff7e8', caption: 'Switch to a tee or hoodie and preview the placement.' },
+      { visual: 'PNG ↓', background: '#20231d', color: '#d7f44e', caption: 'Save your project or export a crisp PNG.' }
+    ];
+
+    function openLogin() {
+      $('loginError').textContent = '';
+      $('loginDialog').showModal();
+      $('loginEmail').focus();
+    }
+
+    function updateAccount() {
+      const signedIn = Boolean(signedInEmail);
+      $('accountEmail').hidden = !signedIn;
+      $('accountEmail').textContent = signedIn ? signedInEmail : '';
+      $('signInButton').hidden = signedIn;
+      $('signOutButton').hidden = !signedIn;
+      $('studioGate').hidden = signedIn;
+      $('studioWorkspace').hidden = !signedIn;
+    }
+
+    function requestStudio() {
+      $('studio').scrollIntoView({ behavior: 'smooth' });
+      if (!signedInEmail) openLogin();
+    }
+
+    function applySample(button) {
+      remember();
+      $('word').value = button.dataset.sampleName;
+      $('ink').value = button.dataset.sampleColor;
+      $('cloth').value = button.dataset.sampleBg;
+      $('font').value = button.dataset.sampleName === 'M' ? 'Georgia' : button.dataset.sampleName === 'FIELD' ? 'Courier New' : 'Arial Black';
+      $('transparent').checked = false;
+      art = null;
+      $('upload').value = '';
+      setMode('logo');
+      toast('Sample style loaded');
+    }
+
+    function showWalkthroughStep(index) {
+      walkIndex = index % walkthrough.length;
+      const step = walkthrough[walkIndex];
+      $('walkVisual').textContent = step.visual;
+      $('walkVisual').style.background = step.background;
+      $('walkVisual').style.color = step.color;
+      $('walkStep').textContent = 'Step ' + (walkIndex + 1) + ' / ' + walkthrough.length;
+      $('walkCaption').textContent = step.caption;
+    }
+
+    function toggleWalkthrough() {
+      if (walkTimer) {
+        clearInterval(walkTimer);
+        walkTimer = null;
+        $('walkPlay').textContent = '▶';
+        $('walkPlay').setAttribute('aria-label', 'Play studio walkthrough');
+        $('walkPlay').setAttribute('aria-pressed', 'false');
+        return;
+      }
+      showWalkthroughStep(walkIndex);
+      $('walkPlay').textContent = 'Ⅱ';
+      $('walkPlay').setAttribute('aria-label', 'Pause studio walkthrough');
+      $('walkPlay').setAttribute('aria-pressed', 'true');
+      walkTimer = setInterval(() => showWalkthroughStep(walkIndex + 1), 3500);
+    }
 
     function snapshot() {
       return {
@@ -490,6 +702,7 @@
     }
 
     function download() {
+      if (!signedInEmail) { openLogin(); return; }
       try {
         const link = document.createElement('a');
         link.download = 'logo-art-pro-' + mode + '.png';
@@ -502,6 +715,7 @@
     }
 
     function saveProject() {
+      if (!signedInEmail) { openLogin(); return; }
       try {
         localStorage.setItem('lap-project', JSON.stringify(snapshot()));
         toast(art ? 'Settings saved — add artwork again on reopening' : 'Project saved on this device');
@@ -510,7 +724,45 @@
       }
     }
 
-    $('startButton').addEventListener('click', () => $('studio').scrollIntoView({ behavior: 'smooth' }));
+    $('startButton').addEventListener('click', requestStudio);
+    $('signInButton').addEventListener('click', openLogin);
+    $('gateSignIn').addEventListener('click', openLogin);
+    $('closeLogin').addEventListener('click', () => $('loginDialog').close());
+    $('loginDialog').addEventListener('click', event => { if (event.target === $('loginDialog')) $('loginDialog').close(); });
+    $('loginForm').addEventListener('submit', event => {
+      event.preventDefault();
+      const email = $('loginEmail').value.trim().toLowerCase();
+      if (!/^[^@\s]+@gmail\.com$/.test(email)) {
+        $('loginError').textContent = 'Use a Gmail address ending in @gmail.com.';
+        return;
+      }
+      signedInEmail = email;
+      try { sessionStorage.setItem('lap-demo-email', email); } catch (error) {}
+      $('loginDialog').close();
+      updateAccount();
+      if (pendingSample) {
+        const sample = pendingSample;
+        pendingSample = null;
+        applySample(sample);
+      }
+      toast('Demo access enabled for this tab');
+    });
+    $('signOutButton').addEventListener('click', () => {
+      signedInEmail = '';
+      try { sessionStorage.removeItem('lap-demo-email'); } catch (error) {}
+      updateAccount();
+      toast('Signed out of demo');
+    });
+    document.querySelectorAll('.sample-card').forEach(button => button.addEventListener('click', () => {
+      if (!signedInEmail) {
+        pendingSample = button;
+        openLogin();
+        return;
+      }
+      applySample(button);
+      $('studio').scrollIntoView({ behavior: 'smooth' });
+    }));
+    $('walkPlay').addEventListener('click', toggleWalkthrough);
     $('topExport').addEventListener('click', download);
     $('exportButton').addEventListener('click', download);
     $('downloadButton').addEventListener('click', download);
@@ -572,6 +824,12 @@
       }
     } catch (error) {}
 
+    try {
+      const email = sessionStorage.getItem('lap-demo-email') || '';
+      if (/^[^@\s]+@gmail\.com$/i.test(email)) signedInEmail = email;
+    } catch (error) {}
+    updateAccount();
+    showWalkthroughStep(0);
     setMode(mode, false);
     $('undoButton').disabled = true;
   </script>
