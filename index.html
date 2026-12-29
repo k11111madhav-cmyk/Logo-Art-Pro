@@ -1,41 +1,579 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#080b12"><title>Logo Art Pro — Future of Design</title>
-<style>
-:root{--bg:#080b12;--panel:#111827;--line:#28364a;--accent:#c5ff38;--cyan:#66eaff;--muted:#9aaac0}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 85% 10%,#162943 0,transparent 35%),var(--bg);color:#f5f8ff;font:15px system-ui,sans-serif}button,input,select{font:inherit}button{cursor:pointer;border:1px solid var(--line);background:#182235;color:white;border-radius:8px;padding:11px 15px}button:hover{border-color:var(--cyan)}button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--cyan)}.primary{background:var(--accent);color:#101500;border:0;font-weight:800}.secondary{background:transparent}.wrap{max-width:1200px;margin:auto;padding:0 24px}header{position:sticky;top:0;z-index:5;background:#080b12eF;border-bottom:1px solid var(--line);backdrop-filter:blur(16px)}nav{display:flex;align-items:center;justify-content:space-between;min-height:70px;gap:20px}.brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:1px}.mark{font:italic 1000 29px Arial,sans-serif;letter-spacing:-5px;transform:skew(-8deg);padding-right:6px}.mark b{color:var(--accent)}nav a{color:var(--muted);text-decoration:none}nav a:hover{color:white}.navlinks{display:flex;gap:22px}.hero{min-height:470px;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:30px;padding:55px 0}.eyebrow{font:12px monospace;color:var(--cyan);letter-spacing:2px}.hero h1{font-size:clamp(48px,7vw,88px);line-height:.92;letter-spacing:-.07em;margin:20px 0}.hero h1 em{color:var(--accent);font-style:normal}.hero p{color:var(--muted);line-height:1.7;max-width:450px}.heroart{aspect-ratio:1.3;border:1px solid #35516a;border-radius:24px;display:grid;place-items:center;position:relative;overflow:hidden;background:linear-gradient(#24394b55 1px,transparent 1px),linear-gradient(90deg,#24394b55 1px,transparent 1px);background-size:32px 32px}.heroart:before{content:"";position:absolute;width:70%;aspect-ratio:1;border:1px solid #66eaff66;border-radius:50%;box-shadow:0 0 70px #1a79a84d,inset 0 0 60px #1a79a82d}.heroart .mark{font-size:clamp(85px,15vw,190px);letter-spacing:-.18em;text-shadow:0 0 40px #c5ff3844}.heroart small{position:absolute;bottom:16px;right:18px;color:var(--cyan);font:11px monospace}.sectionhead{display:flex;justify-content:space-between;align-items:end;gap:15px;margin:32px 0 18px}.sectionhead h2{font-size:30px;margin:0;letter-spacing:-1px}.studio{border:1px solid var(--line);border-radius:18px;overflow:hidden;background:#101722}.tabs{display:flex;gap:8px;padding:14px;border-bottom:1px solid var(--line)}.tabs button.active{background:#24351e;border-color:var(--accent);color:var(--accent)}.workspace{display:grid;grid-template-columns:290px minmax(0,1fr)}.tools{padding:18px;display:flex;flex-direction:column;gap:13px;border-right:1px solid var(--line)}label{display:flex;flex-direction:column;gap:7px;color:var(--muted);font-size:12px}input:not([type=checkbox]),select{width:100%;background:#0b111c;color:white;border:1px solid var(--line);border-radius:7px;padding:10px}input[type=color]{height:42px;padding:3px}input[type=range]{accent-color:var(--accent)}.check{flex-direction:row;align-items:center}.check input{accent-color:var(--accent)}.row{display:flex;gap:8px}.row>*{flex:1}.preview{padding:18px;min-width:0}.previewbar{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:12px}.previewbar span{color:var(--cyan);font:11px monospace}.stage{background:repeating-conic-gradient(#172131 0% 25%,#111a29 0% 50%) 0 0/24px 24px;border-radius:12px;overflow:hidden;display:grid;place-items:center}canvas{width:min(100%,600px);height:auto;display:block;touch-action:none;cursor:grab}.hint{color:var(--muted);font-size:12px;line-height:1.6}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:35px 0}.card{padding:20px;border:1px solid var(--line);border-radius:12px;background:#101722}.card strong{color:var(--cyan)}.card p{color:var(--muted);font-size:13px}footer{padding:40px 0;text-align:center;color:var(--muted);font:11px monospace}button:disabled{opacity:.45;cursor:not-allowed}@media(max-width:700px){.navlinks{display:none}.wrap{padding:0 14px}.hero{grid-template-columns:1fr;min-height:auto}.heroart{max-height:340px}.workspace{grid-template-columns:1fr}.tools{border-right:0;border-bottom:1px solid var(--line)}.cards{grid-template-columns:1fr}.preview{padding:10px}.brand{font-size:12px}}
-</style></head><body>
-<header><nav class="wrap"><div class="brand"><span class="mark">L<b>A</b>P</span><span>LOGO ART PRO</span></div><div class="navlinks"><a href="#home">Home</a><a href="#studio">Studio</a><a href="#features">Features</a></div><button class="primary" onclick="document.getElementById('studio').scrollIntoView()">Launch studio ↗</button></nav></header>
-<main class="wrap" id="home"><section class="hero"><div><div class="eyebrow">NEXT-GEN CREATIVE STUDIO / 001</div><h1>THE FUTURE<br>IS <em>YOURS.</em></h1><p>Build a bold identity. Design custom apparel. Turn your imagination into a brand with Logo Art Pro.</p><button class="primary" onclick="document.getElementById('studio').scrollIntoView()">Create now ↗</button></div><div class="heroart" aria-label="Bold italic LAP streetwear monogram"><span class="mark">L<b>A</b>P</span><small>LOGO ART PRO / 01</small></div></section>
-<div class="sectionhead" id="studio"><div><div class="eyebrow">CREATIVE CONTROL</div><h2>Design studio</h2></div><button onclick="saveProject()">Save project</button></div>
-<section class="studio"><div class="tabs" role="group" aria-label="Design mode"><button id="logoMode" onclick="setMode('logo')">01 / Logo</button><button id="shirtMode" onclick="setMode('shirt')">02 / T-shirt</button><button id="hoodieMode" onclick="setMode('hoodie')">03 / Hoodie</button></div>
-<div class="workspace"><div class="tools">
-<label>Brand text<input id="word" value="LAP" maxlength="40" oninput="draw()"></label>
-<label>Typography<select id="font" onchange="draw()"><option value="Arial Black">Street / Arial Black</option><option value="Impact">Impact</option><option value="Georgia">Classic / Georgia</option><option value="Courier New">Mono / Courier</option></select></label>
-<div class="row"><label>Artwork color<input id="ink" type="color" value="#111111" oninput="draw()"></label><label>Canvas / garment<input id="cloth" type="color" value="#ffffff" oninput="draw()"></label></div>
-<label>Artwork size<input id="scale" type="range" min="30" max="200" value="100" oninput="draw()"></label>
-<label>Rotation<input id="rotation" type="range" min="-180" max="180" value="0" oninput="draw()"></label>
-<label class="check"><input id="transparent" type="checkbox" onchange="draw()"> Transparent logo background</label>
-<button onclick="document.getElementById('upload').click()">＋ Upload artwork</button><input id="upload" type="file" accept="image/*" hidden>
-<button onclick="art=null;upload.value='';draw()">Remove uploaded artwork</button>
-<div class="row"><button onclick="undo()">Undo</button><button onclick="resetDesign()">Reset</button></div>
-<button class="primary" onclick="download()">↓ Export PNG</button>
-</div><div class="preview"><div class="previewbar"><span id="status">LOGO / LIVE PREVIEW</span><span>600 × 600 PX</span></div><div class="stage"><canvas id="canvas" width="600" height="600" aria-label="Interactive design preview"></canvas></div><p class="hint">Drag artwork to position it. Use the sliders to resize and rotate. Uploaded images replace the text artwork.</p></div></div></section>
-<div class="cards" id="features"><div class="card"><strong>01 / IDENTITY</strong><p>Build bold streetwear-inspired logos with custom colors and typography.</p></div><div class="card"><strong>02 / APPAREL</strong><p>Preview your artwork on T-shirts and hoodies in real time.</p></div><div class="card"><strong>03 / EXPORT</strong><p>Download PNG artwork or save your text-based project on this device.</p></div></div></main><footer>LOGO ART PRO © 2026 / CREATE THE NEXT.</footer>
-<script>
-let mode='logo',art=null,px=300,py=300,drag=false,history=[];const c=document.getElementById('canvas'),x=c.getContext('2d'),$=id=>document.getElementById(id);
-function snapshot(){return {mode,px,py,word:$('word').value,font:$('font').value,ink:$('ink').value,cloth:$('cloth').value,scale:$('scale').value,rotation:$('rotation').value,transparent:$('transparent').checked}}
-function remember(){history.push(snapshot());if(history.length>40)history.shift()}
-function undo(){let v=history.pop();if(!v)return;Object.keys(v).forEach(k=>{if(k==='mode')mode=v[k];else if(k==='px')px=v[k];else if(k==='py')py=v[k];else if($(k)){$(k).type==='checkbox'?$(k).checked=v[k]:$(k).value=v[k]}});setMode(mode,false)}
-function draw(){x.clearRect(0,0,600,600);if(mode!=='logo'||!$('transparent').checked){x.fillStyle=mode==='logo'?$('cloth').value:'#eeeeee';x.fillRect(0,0,600,600)}
-if(mode!=='logo'){x.fillStyle=$('cloth').value;x.strokeStyle='#8994a0';x.lineWidth=3;x.beginPath();x.moveTo(210,110);x.lineTo(145,125);x.lineTo(65,260);x.lineTo(150,310);x.lineTo(180,255);x.lineTo(180,500);x.lineTo(420,500);x.lineTo(420,255);x.lineTo(450,310);x.lineTo(535,260);x.lineTo(455,125);x.lineTo(390,110);if(mode==='hoodie')x.quadraticCurveTo(300,-5,210,110);else x.quadraticCurveTo(300,180,210,110);x.closePath();x.fill();x.stroke();if(mode==='hoodie'){x.beginPath();x.moveTo(225,395);x.lineTo(375,395);x.lineTo(365,450);x.lineTo(235,450);x.closePath();x.stroke()}}
-x.save();x.translate(px,py);x.rotate(Number($('rotation').value)*Math.PI/180);let f=Number($('scale').value)/100;
-if(art){let max=(mode==='logo'?300:150)*f;let r=Math.min(max/art.width,max/art.height);x.drawImage(art,-art.width*r/2,-art.height*r/2,art.width*r,art.height*r)}
-else{x.fillStyle=$('ink').value;x.textAlign='center';x.font='italic 900 '+((mode==='logo'?130:60)*f)+'px "'+$('font').value+'"';x.fillText($('word').value,0,0,(mode==='logo'?520:200)*f);if(mode==='logo'){x.font='bold '+(18*f)+'px Arial';x.fillText('LOGO ART PRO',0,50*f)}}x.restore()}
-function setMode(m,reset=true){mode=m;if(reset){px=300;py=300;$('scale').value=100;$('rotation').value=0}$('transparent').disabled=m!=='logo';document.querySelectorAll('.tabs button').forEach(b=>{let on=b.id===m+'Mode';b.classList.toggle('active',on);b.setAttribute('aria-pressed',on)});$('status').textContent=m.toUpperCase()+' / LIVE PREVIEW';draw()}
-function resetDesign(){remember();$('word').value='LAP';$('font').selectedIndex=0;$('ink').value='#111111';$('cloth').value='#ffffff';$('transparent').checked=false;art=null;$('upload').value='';setMode('logo')}
-function position(e){let r=c.getBoundingClientRect();px=Math.max(0,Math.min(600,(e.clientX-r.left)*600/r.width));py=Math.max(0,Math.min(600,(e.clientY-r.top)*600/r.height));draw()}
-c.addEventListener('pointerdown',e=>{remember();drag=true;c.setPointerCapture(e.pointerId);position(e)});c.addEventListener('pointermove',e=>{if(drag)position(e)});c.addEventListener('pointerup',()=>drag=false);c.addEventListener('pointercancel',()=>drag=false);
-$('upload').onchange=e=>{let f=e.target.files[0];if(!f)return;let url=URL.createObjectURL(f),img=new Image();img.onload=()=>{art=img;draw();URL.revokeObjectURL(url)};img.onerror=()=>{URL.revokeObjectURL(url);alert('Could not read this image.')};img.src=url};
-function download(){try{let a=document.createElement('a');a.download='logo-art-pro-'+mode+'.png';a.href=c.toDataURL('image/png');a.click()}catch(e){alert('Could not export this design.')}}
-function saveProject(){try{localStorage.setItem('lap-project',JSON.stringify(snapshot()));alert(art?'Text settings saved. Uploaded artwork must be added again when reopening.':'Project saved on this device.')}catch(e){alert('Project storage is unavailable in this browser.')}}
-try{let v=JSON.parse(localStorage.getItem('lap-project'));if(v){Object.keys(v).forEach(k=>{if(k==='mode')mode=v[k];else if(k==='px')px=v[k];else if(k==='py')py=v[k];else if($(k)){$(k).type==='checkbox'?$(k).checked=v[k]:$(k).value=v[k]}})}}catch(e){}setMode(mode,false);
-</script></body></html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#10110e">
+  <meta name="description" content="Create, preview, and export original logos and apparel designs.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23171813'/%3E%3Ctext x='32' y='40' fill='%23d4f64a' font-family='Arial' font-weight='900' font-size='22' text-anchor='middle'%3ELA%3C/text%3E%3C/svg%3E">
+  <title>Logo Art Pro — Brand Studio</title>
+  <style>
+    :root {
+      --ink: #171813;
+      --paper: #f4f1e8;
+      --panel: #fffdf7;
+      --line: #dedbd1;
+      --lime: #d4f64a;
+      --orange: #ff6b35;
+      --muted: #77796f;
+      --shadow: 0 20px 50px rgba(27, 28, 21, .10);
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    button, input, select { font: inherit; }
+    button { cursor: pointer; }
+
+    .shell { max-width: 1440px; margin: auto; padding: 0 34px; }
+    header {
+      height: 76px;
+      border-bottom: 1px solid rgba(23,24,19,.10);
+      background: rgba(244,241,232,.92);
+      backdrop-filter: blur(14px);
+      position: sticky;
+      top: 0;
+      z-index: 20;
+    }
+    nav { height: 100%; display: flex; align-items: center; justify-content: space-between; }
+    .brand { display: flex; align-items: center; gap: 11px; text-decoration: none; color: inherit; }
+    .brand-mark {
+      width: 40px; height: 40px; border: 2px solid var(--ink); border-radius: 50%;
+      display: grid; place-items: center; font-weight: 900; font-size: 13px; letter-spacing: -2px;
+      transform: rotate(-8deg);
+    }
+    .brand-name { font-size: 14px; font-weight: 900; letter-spacing: .08em; }
+    .nav-actions { display: flex; align-items: center; gap: 8px; }
+    .nav-link { border: 0; background: transparent; padding: 10px 12px; color: #66685f; font-weight: 700; }
+    .nav-link:hover { color: var(--ink); }
+    .btn {
+      min-height: 42px; border: 1px solid var(--ink); border-radius: 100px;
+      padding: 10px 17px; background: var(--panel); color: var(--ink); font-weight: 800;
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      transition: transform .15s ease, box-shadow .15s ease, background .15s ease;
+    }
+    .btn:hover { transform: translateY(-1px); box-shadow: 0 7px 18px rgba(23,24,19,.10); }
+    .btn-primary { background: var(--lime); border-color: var(--ink); }
+    .btn-dark { background: var(--ink); color: white; }
+    .icon-btn { width: 42px; padding: 0; }
+
+    .hero {
+      min-height: 330px;
+      display: grid;
+      grid-template-columns: minmax(0, 1.08fr) minmax(300px, .92fr);
+      align-items: center;
+      gap: 40px;
+      border-bottom: 1px solid rgba(23,24,19,.11);
+    }
+    .hero-copy { padding: 56px 0 48px; }
+    .kicker {
+      display: flex; align-items: center; gap: 9px;
+      font-size: 11px; font-weight: 900; letter-spacing: .16em; text-transform: uppercase;
+    }
+    .kicker-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--orange); }
+    .hero h1 {
+      margin: 17px 0 18px;
+      max-width: 760px;
+      font-size: clamp(52px, 7vw, 96px);
+      line-height: .84;
+      letter-spacing: -.075em;
+      font-weight: 950;
+    }
+    .hero h1 span {
+      display: inline-block;
+      color: var(--panel);
+      -webkit-text-stroke: 2px var(--ink);
+      text-shadow: 4px 4px 0 var(--lime);
+    }
+    .hero-copy p { max-width: 580px; color: #65685f; font-size: 17px; line-height: 1.55; margin: 0 0 26px; }
+    .hero-art {
+      height: 250px;
+      position: relative;
+      overflow: hidden;
+      border-radius: 24px;
+      background: var(--ink);
+      color: var(--lime);
+      isolation: isolate;
+    }
+    .hero-art::before {
+      content: ""; position: absolute; width: 220px; height: 220px; right: -38px; top: -42px;
+      border: 36px solid var(--orange); border-radius: 50%; opacity: .95;
+    }
+    .hero-art::after {
+      content: ""; position: absolute; inset: 0;
+      background: linear-gradient(135deg, transparent 55%, rgba(212,246,74,.10) 55%);
+    }
+    .hero-art strong {
+      position: absolute; left: 28px; bottom: -24px; z-index: 2;
+      font-size: 170px; line-height: 1; letter-spacing: -.14em; font-style: italic;
+      transform: skew(-7deg);
+    }
+    .hero-art small {
+      position: absolute; right: 18px; bottom: 16px; z-index: 3;
+      color: white; font: 800 10px ui-monospace, monospace; letter-spacing: .12em;
+    }
+
+    .studio-section { padding: 26px 0 54px; }
+    .studio-heading { display: flex; align-items: end; justify-content: space-between; margin-bottom: 14px; }
+    .studio-heading h2 { margin: 0; font-size: 30px; letter-spacing: -.04em; }
+    .studio-heading p { margin: 5px 0 0; color: var(--muted); font-size: 13px; }
+
+    .studio {
+      display: grid;
+      grid-template-columns: 280px minmax(0, 1fr);
+      min-height: 650px;
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      background: var(--panel);
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+    .sidebar { border-right: 1px solid var(--line); background: #fbfaf5; }
+    .mode-tabs { display: grid; grid-template-columns: repeat(3,1fr); border-bottom: 1px solid var(--line); }
+    .mode-tabs button {
+      height: 54px; border: 0; border-right: 1px solid var(--line); background: transparent;
+      color: var(--muted); font-size: 11px; font-weight: 900; text-transform: uppercase;
+    }
+    .mode-tabs button:last-child { border-right: 0; }
+    .mode-tabs button.active { background: var(--lime); color: var(--ink); box-shadow: inset 0 -3px 0 var(--ink); }
+    .controls { padding: 18px; display: flex; flex-direction: column; gap: 16px; }
+    label.control { display: flex; flex-direction: column; gap: 7px; font-size: 11px; font-weight: 900; text-transform: uppercase; letter-spacing: .07em; }
+    input[type="text"], select {
+      width: 100%; height: 44px; border: 1px solid var(--line); border-radius: 8px;
+      background: white; color: var(--ink); padding: 0 11px; outline: none;
+    }
+    input[type="text"]:focus, select:focus { border-color: var(--ink); box-shadow: 0 0 0 3px rgba(212,246,74,.55); }
+    .control-row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    input[type="color"] {
+      width: 100%; height: 44px; border: 1px solid var(--line); border-radius: 8px;
+      background: white; padding: 5px; cursor: pointer;
+    }
+    input[type="range"] { width: 100%; accent-color: var(--ink); }
+    .range-head { display: flex; justify-content: space-between; }
+    .range-head output { color: var(--muted); font-size: 11px; }
+    .check-row { display: flex; align-items: center; gap: 9px; font-size: 12px; font-weight: 700; }
+    .check-row input { accent-color: var(--ink); }
+    .divider { height: 1px; background: var(--line); margin: 2px -18px; }
+    .action-row { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+    .action-row .btn { width: 100%; min-height: 40px; font-size: 12px; }
+    .upload-btn { width: 100%; background: white; min-height: 44px; }
+
+    .canvas-pane { min-width: 0; display: grid; grid-template-rows: 54px minmax(0,1fr); background: #eeece4; }
+    .canvas-bar {
+      display: flex; align-items: center; justify-content: space-between;
+      border-bottom: 1px solid var(--line); background: var(--panel); padding: 0 16px;
+    }
+    .canvas-status { display: flex; align-items: center; gap: 8px; font-size: 11px; font-weight: 900; letter-spacing: .08em; }
+    .live-dot { width: 7px; height: 7px; border-radius: 50%; background: #55b86e; box-shadow: 0 0 0 3px #dff0e2; }
+    .canvas-tools { display: flex; gap: 7px; }
+    .canvas-tools .btn { min-height: 34px; height: 34px; padding: 6px 11px; font-size: 11px; }
+    .canvas-wrap {
+      min-height: 594px; display: grid; place-items: center; padding: 24px;
+      background-image: radial-gradient(#cbc8bd 1px, transparent 1px);
+      background-size: 18px 18px;
+    }
+    .stage {
+      width: min(100%, 590px); aspect-ratio: 1;
+      border-radius: 12px; overflow: hidden;
+      background: white; box-shadow: 0 12px 35px rgba(23,24,19,.16);
+    }
+    canvas { width: 100%; height: 100%; display: block; touch-action: none; cursor: grab; }
+    canvas:active { cursor: grabbing; }
+
+    .feature-strip {
+      display: grid; grid-template-columns: repeat(3,1fr); border-top: 1px solid var(--line);
+      margin: 0 -34px; padding: 20px 34px 0;
+    }
+    .feature { display: grid; grid-template-columns: 36px 1fr; gap: 10px; padding: 4px 25px 4px 0; }
+    .feature:not(:first-child) { border-left: 1px solid var(--line); padding-left: 25px; }
+    .feature-number { font-size: 11px; font-weight: 900; color: var(--orange); }
+    .feature strong { display: block; font-size: 13px; margin-bottom: 3px; }
+    .feature p { margin: 0; color: var(--muted); font-size: 12px; line-height: 1.5; }
+
+    footer {
+      min-height: 70px; display: flex; align-items: center; justify-content: space-between;
+      color: var(--muted); font-size: 11px; border-top: 1px solid rgba(23,24,19,.10);
+    }
+    .toast {
+      position: fixed; left: 50%; bottom: 24px; z-index: 50; transform: translate(-50%, 20px);
+      background: var(--ink); color: white; border-radius: 100px; padding: 12px 18px;
+      font-size: 13px; font-weight: 800; opacity: 0; pointer-events: none; transition: .2s ease;
+    }
+    .toast.show { opacity: 1; transform: translate(-50%,0); }
+    button:disabled { opacity: .42; cursor: not-allowed; transform: none !important; box-shadow: none !important; }
+    button:focus-visible, input:focus-visible, select:focus-visible { outline: 3px solid rgba(255,107,53,.55); outline-offset: 2px; }
+
+    @media (max-width: 900px) {
+      .shell { padding: 0 20px; }
+      .hero { grid-template-columns: 1fr; gap: 0; }
+      .hero-copy { padding: 42px 0 28px; }
+      .hero-art { display: none; }
+      .hero h1 { font-size: clamp(54px, 13vw, 82px); }
+      .studio { grid-template-columns: 240px minmax(0,1fr); }
+      .feature-strip { margin: 0 -20px; padding-left: 20px; padding-right: 20px; }
+    }
+    @media (max-width: 700px) {
+      .shell { padding: 0 14px; }
+      header { height: 66px; }
+      .brand-name { display: none; }
+      .nav-link { display: none; }
+      .nav-actions .btn { min-height: 38px; }
+      .hero { min-height: auto; }
+      .hero-copy { padding: 34px 0 30px; }
+      .hero h1 { font-size: clamp(48px, 17vw, 68px); }
+      .hero-copy p { font-size: 15px; }
+      .studio-heading { align-items: center; }
+      .studio-heading p { display: none; }
+      .studio { grid-template-columns: 1fr; }
+      .sidebar { border-right: 0; border-bottom: 1px solid var(--line); }
+      .controls { display: grid; grid-template-columns: 1fr 1fr; }
+      .controls .divider { grid-column: 1/-1; }
+      .controls .action-row, .controls > .upload-btn, .controls > .btn { grid-column: 1/-1; }
+      .canvas-pane { grid-template-rows: 50px auto; }
+      .canvas-wrap { min-height: 360px; padding: 12px; }
+      .canvas-tools .btn span { display: none; }
+      .feature-strip { grid-template-columns: 1fr; margin: 0 -14px; padding: 16px 14px 0; }
+      .feature { padding: 12px 0; }
+      .feature:not(:first-child) { border-left: 0; border-top: 1px solid var(--line); padding-left: 0; }
+      footer { text-align: left; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="shell">
+      <a class="brand" href="#top" aria-label="Logo Art Pro home">
+        <span class="brand-mark">LA</span>
+        <span class="brand-name">LOGO ART PRO</span>
+      </a>
+      <div class="nav-actions">
+        <a class="nav-link" href="#studio">Studio</a>
+        <button class="btn btn-primary" id="topExport">Export <span aria-hidden="true">↗</span></button>
+      </div>
+    </nav>
+  </header>
+
+  <main class="shell" id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="kicker"><span class="kicker-dot"></span> Independent brand studio</div>
+        <h1>Make it<br><span>yours.</span></h1>
+        <p>Create an original mark, style your lettering, and preview it on apparel in real time.</p>
+        <button class="btn btn-dark" id="startButton">Open the studio <span aria-hidden="true">↓</span></button>
+      </div>
+      <div class="hero-art" aria-label="Bold LAP monogram">
+        <strong>LAP</strong>
+        <small>STUDIO / 001</small>
+      </div>
+    </section>
+
+    <section class="studio-section" id="studio">
+      <div class="studio-heading">
+        <div>
+          <h2>Design studio</h2>
+          <p>Shape your identity, then export it in a single click.</p>
+        </div>
+        <button class="btn" id="saveTop">Save project</button>
+      </div>
+
+      <div class="studio">
+        <aside class="sidebar">
+          <div class="mode-tabs" role="group" aria-label="Design mode">
+            <button id="logoMode" class="active" aria-pressed="true">Logo</button>
+            <button id="shirtMode" aria-pressed="false">T-shirt</button>
+            <button id="hoodieMode" aria-pressed="false">Hoodie</button>
+          </div>
+          <div class="controls">
+            <label class="control">Brand text
+              <input id="word" type="text" value="LAP" maxlength="40" autocomplete="off">
+            </label>
+            <label class="control">Typeface
+              <select id="font">
+                <option value="Arial Black">Bold Sans</option>
+                <option value="Impact">Impact</option>
+                <option value="Georgia">Editorial</option>
+                <option value="Courier New">Monospace</option>
+              </select>
+            </label>
+            <div class="control-row">
+              <label class="control">Artwork
+                <input id="ink" type="color" value="#171813">
+              </label>
+              <label class="control">Canvas
+                <input id="cloth" type="color" value="#fffdf7">
+              </label>
+            </div>
+            <label class="control">
+              <span class="range-head"><span>Size</span><output id="scaleValue">100%</output></span>
+              <input id="scale" type="range" min="30" max="200" value="100">
+            </label>
+            <label class="control">
+              <span class="range-head"><span>Rotation</span><output id="rotationValue">0°</output></span>
+              <input id="rotation" type="range" min="-180" max="180" value="0">
+            </label>
+            <label class="check-row">
+              <input id="transparent" type="checkbox"> Transparent background
+            </label>
+            <div class="divider"></div>
+            <button class="btn upload-btn" id="uploadButton">＋ Upload artwork</button>
+            <input id="upload" type="file" accept="image/*" hidden>
+            <button class="btn upload-btn" id="removeArt">Remove artwork</button>
+            <div class="action-row">
+              <button class="btn" id="undoButton">Undo</button>
+              <button class="btn" id="resetButton">Reset</button>
+            </div>
+            <button class="btn btn-primary" id="downloadButton">Download PNG ↓</button>
+          </div>
+        </aside>
+
+        <section class="canvas-pane" aria-label="Design preview">
+          <div class="canvas-bar">
+            <div class="canvas-status"><span class="live-dot"></span><span id="status">LOGO / LIVE</span></div>
+            <div class="canvas-tools">
+              <button class="btn" id="saveButton">Save</button>
+              <button class="btn btn-primary" id="exportButton">Export <span>PNG</span></button>
+            </div>
+          </div>
+          <div class="canvas-wrap">
+            <div class="stage">
+              <canvas id="canvas" width="600" height="600" aria-label="Interactive design preview"></canvas>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <div class="feature-strip">
+        <div class="feature"><span class="feature-number">01</span><div><strong>Build your mark</strong><p>Typography, color, scale, and rotation.</p></div></div>
+        <div class="feature"><span class="feature-number">02</span><div><strong>Preview apparel</strong><p>See your artwork on tees and hoodies.</p></div></div>
+        <div class="feature"><span class="feature-number">03</span><div><strong>Export instantly</strong><p>Download a clean 600 × 600 PNG.</p></div></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="shell">
+    <span>LOGO ART PRO © 2026</span>
+    <span>CREATE WITHOUT LIMITS</span>
+  </footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    let mode = 'logo', art = null, px = 300, py = 300, dragging = false, history = [];
+    const c = document.getElementById('canvas');
+    const x = c.getContext('2d');
+    const $ = id => document.getElementById(id);
+
+    function snapshot() {
+      return {
+        mode, px, py, word: $('word').value, font: $('font').value,
+        ink: $('ink').value, cloth: $('cloth').value, scale: $('scale').value,
+        rotation: $('rotation').value, transparent: $('transparent').checked
+      };
+    }
+
+    function remember() {
+      history.push(snapshot());
+      if (history.length > 40) history.shift();
+      $('undoButton').disabled = history.length === 0;
+    }
+
+    function toast(message) {
+      const el = $('toast');
+      el.textContent = message;
+      el.classList.add('show');
+      clearTimeout(toast.timer);
+      toast.timer = setTimeout(() => el.classList.remove('show'), 2200);
+    }
+
+    function draw() {
+      x.clearRect(0, 0, 600, 600);
+      if (mode !== 'logo' || !$('transparent').checked) {
+        x.fillStyle = mode === 'logo' ? $('cloth').value : '#eeece4';
+        x.fillRect(0, 0, 600, 600);
+      }
+
+      if (mode !== 'logo') {
+        x.fillStyle = $('cloth').value;
+        x.strokeStyle = '#99998f';
+        x.lineWidth = 3;
+        x.beginPath();
+        x.moveTo(210,110); x.lineTo(145,125); x.lineTo(65,260);
+        x.lineTo(150,310); x.lineTo(180,255); x.lineTo(180,500);
+        x.lineTo(420,500); x.lineTo(420,255); x.lineTo(450,310);
+        x.lineTo(535,260); x.lineTo(455,125); x.lineTo(390,110);
+        if (mode === 'hoodie') x.quadraticCurveTo(300,-5,210,110);
+        else x.quadraticCurveTo(300,180,210,110);
+        x.closePath(); x.fill(); x.stroke();
+
+        if (mode === 'hoodie') {
+          x.beginPath();
+          x.moveTo(225,395); x.lineTo(375,395); x.lineTo(365,450); x.lineTo(235,450);
+          x.closePath(); x.stroke();
+        }
+      }
+
+      x.save();
+      x.translate(px, py);
+      x.rotate(Number($('rotation').value) * Math.PI / 180);
+      const factor = Number($('scale').value) / 100;
+
+      if (art) {
+        const max = (mode === 'logo' ? 300 : 150) * factor;
+        const ratio = Math.min(max / art.width, max / art.height);
+        x.drawImage(art, -art.width * ratio / 2, -art.height * ratio / 2, art.width * ratio, art.height * ratio);
+      } else {
+        x.fillStyle = $('ink').value;
+        x.textAlign = 'center';
+        x.textBaseline = 'middle';
+        x.font = 'italic 900 ' + ((mode === 'logo' ? 130 : 60) * factor) + 'px "' + $('font').value + '"';
+        x.fillText($('word').value, 0, 0, (mode === 'logo' ? 520 : 200) * factor);
+        if (mode === 'logo') {
+          x.font = '800 ' + (18 * factor) + 'px Arial';
+          x.fillText('LOGO ART PRO', 0, 82 * factor);
+        }
+      }
+      x.restore();
+      $('scaleValue').value = $('scale').value + '%';
+      $('rotationValue').value = $('rotation').value + '°';
+    }
+
+    function setMode(next, resetPosition = true) {
+      mode = next;
+      if (resetPosition) { px = 300; py = 300; $('scale').value = 100; $('rotation').value = 0; }
+      $('transparent').disabled = mode !== 'logo';
+      document.querySelectorAll('.mode-tabs button').forEach(button => {
+        const active = button.id === mode + 'Mode';
+        button.classList.toggle('active', active);
+        button.setAttribute('aria-pressed', active);
+      });
+      $('status').textContent = mode.toUpperCase() + ' / LIVE';
+      draw();
+    }
+
+    function undo() {
+      const state = history.pop();
+      if (!state) return;
+      Object.keys(state).forEach(key => {
+        if (key === 'mode') mode = state[key];
+        else if (key === 'px') px = state[key];
+        else if (key === 'py') py = state[key];
+        else if ($(key)) $(key).type === 'checkbox' ? $(key).checked = state[key] : $(key).value = state[key];
+      });
+      setMode(mode, false);
+      $('undoButton').disabled = history.length === 0;
+      toast('Last change undone');
+    }
+
+    function resetDesign() {
+      remember();
+      $('word').value = 'LAP';
+      $('font').selectedIndex = 0;
+      $('ink').value = '#171813';
+      $('cloth').value = '#fffdf7';
+      $('transparent').checked = false;
+      art = null;
+      $('upload').value = '';
+      setMode('logo');
+      toast('Design reset');
+    }
+
+    function position(event) {
+      const rect = c.getBoundingClientRect();
+      px = Math.max(0, Math.min(600, (event.clientX - rect.left) * 600 / rect.width));
+      py = Math.max(0, Math.min(600, (event.clientY - rect.top) * 600 / rect.height));
+      draw();
+    }
+
+    function download() {
+      try {
+        const link = document.createElement('a');
+        link.download = 'logo-art-pro-' + mode + '.png';
+        link.href = c.toDataURL('image/png');
+        link.click();
+        toast('PNG exported');
+      } catch (error) {
+        toast('Could not export this design');
+      }
+    }
+
+    function saveProject() {
+      try {
+        localStorage.setItem('lap-project', JSON.stringify(snapshot()));
+        toast(art ? 'Settings saved — add artwork again on reopening' : 'Project saved on this device');
+      } catch (error) {
+        toast('Project storage is unavailable');
+      }
+    }
+
+    $('startButton').addEventListener('click', () => $('studio').scrollIntoView({ behavior: 'smooth' }));
+    $('topExport').addEventListener('click', download);
+    $('exportButton').addEventListener('click', download);
+    $('downloadButton').addEventListener('click', download);
+    $('saveButton').addEventListener('click', saveProject);
+    $('saveTop').addEventListener('click', saveProject);
+    $('undoButton').addEventListener('click', undo);
+    $('resetButton').addEventListener('click', resetDesign);
+    $('uploadButton').addEventListener('click', () => $('upload').click());
+    $('removeArt').addEventListener('click', () => { remember(); art = null; $('upload').value = ''; draw(); toast('Artwork removed'); });
+
+    $('word').addEventListener('input', () => { remember(); draw(); });
+    $('font').addEventListener('change', () => { remember(); draw(); });
+    $('ink').addEventListener('change', () => { remember(); draw(); });
+    $('cloth').addEventListener('change', () => { remember(); draw(); });
+    $('scale').addEventListener('input', draw);
+    $('rotation').addEventListener('input', draw);
+    $('scale').addEventListener('change', remember);
+    $('rotation').addEventListener('change', remember);
+    $('transparent').addEventListener('change', () => { remember(); draw(); });
+    $('logoMode').addEventListener('click', () => { remember(); setMode('logo'); });
+    $('shirtMode').addEventListener('click', () => { remember(); setMode('shirt'); });
+    $('hoodieMode').addEventListener('click', () => { remember(); setMode('hoodie'); });
+
+    c.addEventListener('pointerdown', event => {
+      remember();
+      dragging = true;
+      c.setPointerCapture(event.pointerId);
+      position(event);
+    });
+    c.addEventListener('pointermove', event => { if (dragging) position(event); });
+    c.addEventListener('pointerup', () => dragging = false);
+    c.addEventListener('pointercancel', () => dragging = false);
+
+    $('upload').onchange = event => {
+      const file = event.target.files[0];
+      if (!file) return;
+      const url = URL.createObjectURL(file);
+      const image = new Image();
+      image.onload = () => {
+        remember();
+        art = image;
+        draw();
+        URL.revokeObjectURL(url);
+        toast('Artwork added');
+      };
+      image.onerror = () => { URL.revokeObjectURL(url); toast('Could not read this image'); };
+      image.src = url;
+    };
+
+    try {
+      const saved = JSON.parse(localStorage.getItem('lap-project'));
+      if (saved) {
+        Object.keys(saved).forEach(key => {
+          if (key === 'mode') mode = saved[key];
+          else if (key === 'px') px = saved[key];
+          else if (key === 'py') py = saved[key];
+          else if ($(key)) $(key).type === 'checkbox' ? $(key).checked = saved[key] : $(key).value = saved[key];
+        });
+      }
+    } catch (error) {}
+
+    setMode(mode, false);
+    $('undoButton').disabled = true;
+  </script>
+</body>
+</html>
