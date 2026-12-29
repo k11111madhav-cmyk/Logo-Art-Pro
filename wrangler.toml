@@ -1,0 +1,12 @@
+name = "logo-art-pro-ai"
+main = "worker/index.mjs"
+compatibility_date = "2025-01-01"
+
+[vars]
+ALLOWED_ORIGIN = "https://k11111madhav-cmyk.github.io"
+GEMINI_MODEL = "gemini-2.5-flash-image"
+
+[[ratelimits]]
+name = "DESIGN_LIMITER"
+namespace_id = "1001"
+simple = { limit = 8, period = 3600 }

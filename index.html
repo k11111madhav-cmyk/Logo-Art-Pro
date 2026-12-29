@@ -20,6 +20,7 @@
     }
 
     * { box-sizing: border-box; }
+    [hidden] { display: none !important; }
     html { scroll-behavior: smooth; }
     body {
       margin: 0;
@@ -193,6 +194,12 @@
     }
     input[type="text"]:focus, select:focus { border-color: var(--ink); box-shadow: 0 0 0 3px rgba(212,246,74,.55); }
     .control-row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .ai-builder { display: flex; flex-direction: column; gap: 8px; padding: 12px; border: 1px solid #d6dfaa; border-radius: 10px; background: #f5f8e9; }
+    .ai-builder label { font-size: 11px; font-weight: 900; letter-spacing: .07em; text-transform: uppercase; }
+    .ai-builder textarea { min-height: 84px; resize: vertical; border: 1px solid var(--line); border-radius: 7px; padding: 10px; background: white; color: var(--ink); font: inherit; font-size: 13px; line-height: 1.45; }
+    .ai-builder textarea:focus { outline: 2px solid rgba(212,246,74,.9); outline-offset: 1px; }
+    .ai-builder .btn { width: 100%; font-size: 12px; }
+    .ai-status { min-height: 16px; margin: 0; color: var(--muted); font-size: 11px; line-height: 1.45; }
     input[type="color"] {
       width: 100%; height: 44px; border: 1px solid var(--line); border-radius: 8px;
       background: white; padding: 5px; cursor: pointer;
@@ -310,6 +317,7 @@
       .studio { grid-template-columns: 1fr; }
       .sidebar { border-right: 0; border-bottom: 1px solid var(--line); }
       .controls { display: grid; grid-template-columns: 1fr 1fr; }
+      .controls > .ai-builder { grid-column: 1/-1; }
       .controls .divider { grid-column: 1/-1; }
       .controls .action-row, .controls > .upload-btn, .controls > .btn { grid-column: 1/-1; }
       .canvas-pane { grid-template-rows: 50px auto; }
@@ -424,6 +432,12 @@
             <label class="control">Brand text
               <input id="word" type="text" value="LAP" maxlength="40" autocomplete="off">
             </label>
+            <div class="ai-builder">
+              <label for="designIdea">Describe your design idea</label>
+              <textarea id="designIdea" maxlength="400" placeholder="A bold mountain coffee brand with a simple sunrise mark..."></textarea>
+              <button class="btn btn-primary" id="generateButton">✦ Generate with Gemini</button>
+              <p class="ai-status" id="aiStatus" aria-live="polite">AI generator setup is required before this can run.</p>
+            </div>
             <label class="control">Typeface
               <select id="font">
                 <option value="Arial Black">Bold Sans</option>
@@ -508,6 +522,7 @@
     <p class="login-demo-note">Demo sign-in only. This does not authenticate with Google, verify ownership, or create a secure account. Don't enter a password.</p>
   </dialog>
 
+  <script src="config.js"></script>
   <script>
     let mode = 'logo', art = null, px = 300, py = 300, dragging = false, history = [];
     let signedInEmail = '', pendingSample = null, walkTimer = null, walkIndex = 0;
@@ -724,6 +739,52 @@
       }
     }
 
+    async function generateDesign() {
+      if (!signedInEmail) { openLogin(); return; }
+      const idea = $('designIdea').value.trim();
+      const endpoint = window.LAP_CONFIG?.AI_WORKER_URL?.trim().replace(/\/+$/, '');
+      if (idea.length < 3) {
+        $('aiStatus').textContent = 'Describe your idea in a few words first.';
+        $('designIdea').focus();
+        return;
+      }
+      if (!endpoint) {
+        $('aiStatus').textContent = 'Not connected yet. Deploy the Cloudflare Worker and set AI_WORKER_URL in config.js.';
+        return;
+      }
+
+      const button = $('generateButton');
+      button.disabled = true;
+      $('aiStatus').textContent = 'Creating an original logo from your idea…';
+      try {
+        const response = await fetch(endpoint + '/design', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ idea })
+        });
+        const result = await response.json();
+        if (!response.ok) throw new Error(result.error || 'The design service could not complete this request.');
+        if (!result.image || !/^image\/(?:png|jpeg|webp)$/.test(result.mimeType || '') ||
+            typeof result.image !== 'string' || result.image.length > 10_000_000 ||
+            !/^[A-Za-z0-9+/]+={0,2}$/.test(result.image)) {
+          throw new Error('The design service returned an unsupported image.');
+        }
+
+        const image = new Image();
+        image.src = 'data:' + result.mimeType + ';base64,' + result.image;
+        await image.decode();
+        remember();
+        art = image;
+        $('upload').value = '';
+        setMode('logo');
+        $('aiStatus').textContent = 'Your generated logo is ready. Drag it to reposition, then export or save.';
+      } catch (error) {
+        $('aiStatus').textContent = error.message || 'Could not generate a design. Please try again.';
+      } finally {
+        button.disabled = false;
+      }
+    }
+
     $('startButton').addEventListener('click', requestStudio);
     $('signInButton').addEventListener('click', openLogin);
     $('gateSignIn').addEventListener('click', openLogin);
@@ -763,6 +824,7 @@
       $('studio').scrollIntoView({ behavior: 'smooth' });
     }));
     $('walkPlay').addEventListener('click', toggleWalkthrough);
+    $('generateButton').addEventListener('click', generateDesign);
     $('topExport').addEventListener('click', download);
     $('exportButton').addEventListener('click', download);
     $('downloadButton').addEventListener('click', download);
